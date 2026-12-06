@@ -6,12 +6,12 @@ you want by name.
 
 ## Scripts
 
-- `main.lua` walks to a starting chest, descends to bedrock to record the offset in
-  `settings.conf`, then mines its way back to the surface. It refuels when the level drops
-  below 1000.
-- `mine.lua` is a standalone 25×25 quarry. Progress is saved in `direction.log` and unwanted
-  blocks are dropped as it goes.
+- `main.lua` is an unfinished quarry script designed to record the bedrock offset in
+  `settings.conf` and then mine back to the surface.
+- `mine.lua` is a standalone 25×25 quarry. It saves the turtle’s facing in `direction.log`
+  and drops unwanted blocks as it mines.
 - `ender_mine.lua` refuels the turtle to 1000 and does nothing else.
-- `tree.lua` is aTreeFarm 1.04 by Kaikaku (2018-01-07), included unmodified. Run it and
+- `tree.lua` is aTreeFarm 1.04b by Kaikaku (2018-01-07), included unmodified. Run it and
   follow the on-screen setup.
-- `move.lua`, `utils.lua` and `debug.lua` hold the helpers the scripts above share.
+- `utils.lua` contains helpers used by `main.lua` and `ender_mine.lua`. `move.lua` and
+  `debug.lua` contain additional helpers.
