@@ -11,7 +11,5 @@ you want by name.
 - `mine.lua` is a standalone 25×25 quarry. It saves the turtle’s facing in `direction.log`
   and drops unwanted blocks as it mines.
 - `ender_mine.lua` refuels the turtle to 1000 and does nothing else.
-- `tree.lua` is aTreeFarm 1.04b by Kaikaku (2018-01-07), included unmodified. Run it and
-  follow the on-screen setup.
-- `utils.lua` contains helpers used by `main.lua` and `ender_mine.lua`. `move.lua` and
-  `debug.lua` contain additional helpers.
+- `tree.lua` is aTreeFarm 1.04b by Kaikaku (2018-01-07). Follow its on-screen setup.
+- `utils.lua`, `move.lua`, and `debug.lua` contain helper functions.
