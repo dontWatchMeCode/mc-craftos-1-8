@@ -13,3 +13,7 @@ you want by name.
 - `ender_mine.lua` refuels the turtle to 1000 and does nothing else.
 - `tree.lua` is aTreeFarm 1.04b by Kaikaku (2018-01-07). Follow its on-screen setup.
 - `utils.lua`, `move.lua`, and `debug.lua` contain helper functions.
+
+## License
+
+Public domain under the [Unlicense](LICENSE). `tree.lua` (aTreeFarm by Kaikaku) is third-party code and not covered.
